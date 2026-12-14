@@ -5,6 +5,8 @@ title: "Cronan's Thirty Years War AAR"
 **Book:** The Thirty Years War: Europe’s Tragedy by [[The Thirty Years War Europe's Tragedy|Peter H. Wilson]]
 **Game:** Wargame Design Studio (WDS) — *Thirty Years War*
 
+	I bought the Thirty Years War game from Wargame Design Studio last and realized I knew next to nothing about the conflict. This inspired me to want to know more about it so I bought the book by Wilson. Through reading the book and starting to watch some videos I realized how complicated the conflict actually was. Then decided I would learn by playing battles called out in the book and by doing my own research to build an AAR wiki. Thus that is what this project is. I will be playing all scenarios using the historical variant and playing the side recommended in the scenario description. I will also be using the default rules.
+
 ---
 
 ## Pre-War Reading & Tutorial

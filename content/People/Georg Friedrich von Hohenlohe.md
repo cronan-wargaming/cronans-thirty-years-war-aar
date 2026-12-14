@@ -10,6 +10,7 @@ tags:
   - General
   - WhiteMountain
 ---
+![[Hohenlohe_img.png]]
 # Georg Friedrich von Hohenlohe
 
 ## Overview & Role in the War
