@@ -2,7 +2,7 @@
 title: "Cronan's Thirty Years War AAR"
 ---
 
-**Book:** *The Thirty Years War: Europe’s Tragedy* by [[The Thirty Years War Europe's Tragedy|Peter H. Wilson]]
+**Book:** The Thirty Years War: Europe’s Tragedy by [[The Thirty Years War Europe's Tragedy|Peter H. Wilson]]
 **Game:** Wargame Design Studio (WDS) — *Thirty Years War*
 
 ---
