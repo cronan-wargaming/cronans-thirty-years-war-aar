@@ -13,10 +13,14 @@ tags: [WDS, ThirtyYearsWar, AAR]
 
 # AAR: [Battle Name] ([Date])
 
-## 1. Historical Context (Peter H. Wilson)
+## 1. Historical Context
 * **Strategic Situation:** 
-* **Commanders & Armies:** 
-* **Key Quote / Note from [[The Thirty Years War Europe's Tragedy]] (p. XX):** 
+* **Commanders & Armies:**
+	* **Imperial / Catholic:** 
+	* **Anti-Imperial / Protestant:** 
+
+### Key Quotes
+> [!quote] [[The Thirty Years War Europe's Tragedy|Wilson]] (p. XX)
 > "Paste notable quote or insight from the book here."
 
 ---

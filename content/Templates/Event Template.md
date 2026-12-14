@@ -19,5 +19,5 @@ tags: [ThirtyYearsWar, Event]
 * **Related WDS Scenarios:** [[AAR - YYYY-MM-DD Battle Name]]
 
 ## Notes & Quotes from Sources
-* **Wilson (p. XX):** 
+* **[[The Thirty Years War Europe's Tragedy|Wilson]] (p. XX):** 
 * **Other Sources:** 

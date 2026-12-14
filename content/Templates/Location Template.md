@@ -32,5 +32,5 @@ tags: [ThirtyYearsWar, Location]
 ---
 
 ## 4. Notes & Quotes from Sources
-* **Wilson (p. XX):** 
+* **[[The Thirty Years War Europe's Tragedy|Wilson]] (p. XX):** 
 * **Other Sources:** 
