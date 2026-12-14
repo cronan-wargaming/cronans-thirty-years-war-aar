@@ -8,11 +8,10 @@ tags:
   - Empire
 ---
 
-# [Holy Roman Empire]
+# Holy Roman Empire
 
 ## Key Commanders
 * [[Charles Bonaventure de Longueval]]
-* [[Person Name]]
 
 ## WDS Game Mechanics & Unit Notes
 * **Typical Unit Quality / Morale:** 
@@ -20,4 +19,4 @@ tags:
 * **Vulnerabilities to Watch For:** 
 
 ## Major Engagements
-* [[AAR - YYYY-MM-DD Battle Name]]
+* [[1619-06-10 Sablat]]

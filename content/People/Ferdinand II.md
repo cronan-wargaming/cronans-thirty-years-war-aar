@@ -10,7 +10,7 @@ tags:
   - HolyRomanEmperor
 ---
 ![[Ferdinand_II_img.png]]
-# [Ferdinand II]
+# Ferdinand II
 
 ## Overview & Role in the War
 * **Faction / Allegiance:** [[Holy Roman Empire]], [[Hapsburgs]]
@@ -22,5 +22,5 @@ tags:
 * [[Death of Matthias]]
 * [[Electors Meeting]]
 ## Notes & Quotes from Sources
-* **Wilson (p. 281):** "For Ferdinand, the Bohemian Revolt was a distraction from his primary goal of securing the imperial crown"
+* **[[The Thirty Years War Europe's Tragedy|Wilson]] (p. 281):** "For Ferdinand, the Bohemian Revolt was a distraction from his primary goal of securing the imperial crown."
 * **Other Sources:** 

@@ -1,38 +1,35 @@
 ---
 location_name: Záblatí
 region_or_state: Bohemia
-location_type: City
+location_type: Town
 strategic_importance: Low
 tags:
   - ThirtyYearsWar
   - Location
 ---
 
-# [Záblatí] ([Bohemia])
+# Záblatí (Bohemia)
 
 ## 1. Strategic & Geographic Overview
-* **Geographic Setting:** *(e.g., Elbe River crossing, Palatinate crossroads, Bohemian plain)*
+* **Geographic Setting:** 
 * **Controlling Faction(s) Over Time:** 
-* **Why Armies Fought Here:** *(Supply lines, winter quarters, imperial free city, river access)*
+* **Why Armies Fought Here:** 
 
 ---
 
 ## 2. Battlefield Terrain & Tactical Features
-* **Key Terrain:** gently rolling hills with low lying agricultural landscapes and compact rural settlements.
-* **Weather & Seasonal Factors:** *(e.g., autumn fog at Lützen, mud, winter siege conditions)*
-* **WDS Map & Hex Notes:** *(Elevation advantages, choke points, line-of-sight blockers, victory hex locations)*
-
-![[Insert_Location_Overview_Map.png]]
-*Caption: Strategic or WDS Jump Map view of the area.*
+* **Key Terrain:** Gently rolling hills with low-lying agricultural landscapes and compact rural settlements.
+* **Weather & Seasonal Factors:** 
+* **WDS Map & Hex Notes:** 
 
 ---
 
 ## 3. Engagements & Sieges at This Location
-* [[AAR - YYYY-MM-DD Battle Name]] — 
-* [[Event - Siege or Campaign Name]] — 
+* [[1619-06-10 Sablat]]
+* [[Bohemian Revolt]]
 
 ---
 
 ## 4. Notes & Quotes from Sources
-* **Wilson (p. XX):** 
+* **[[The Thirty Years War Europe's Tragedy|Wilson]]:** 
 * **Other Sources:** 

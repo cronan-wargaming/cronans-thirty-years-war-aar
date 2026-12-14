@@ -10,23 +10,22 @@ tags:
   - General
   - WhiteMountain
 ---
-![[Mansfeld_img.png]]
-# [Georg Friedrich von Hohenlohe]
+# Georg Friedrich von Hohenlohe
 
 ## Overview & Role in the War
 * **Faction / Allegiance:** [[Anti Imperial]], [[Kingdom of Bohemia]]
-* **Political or Military Role:** General commander of the Estates
+* **Political or Military Role:** General and commander of the Estates' forces
 * **Personality & Reputation:** 
 
 ## Tactical & Strategic Style
-* **Preferred Tactics:** *(e.g., aggressive cavalry charges, entrenched defense, mobile artillery)*
+* **Preferred Tactics:** 
 * **Strengths & Weaknesses:** 
-* **WDS Game Rating / Notes:** *(How the game models their leadership range, morale bonus, or command quality)*
+* **WDS Game Rating / Notes:** 
 
 ## Key Battles & Events
-* Sablat
+* [[1619-06-10 Sablat]]
 * White Mountain
 
 ## Notes & Quotes from Sources
-* **Wilson (p. XX):** 
+* **[[The Thirty Years War Europe's Tragedy|Wilson]]:** 
 * **Other Sources:** 

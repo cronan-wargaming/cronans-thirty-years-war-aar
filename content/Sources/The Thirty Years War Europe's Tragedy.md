@@ -9,18 +9,21 @@ tags:
   - Source
 ---
 ![[Wilson_book_img.png]]
-# [The Thirty Years War Europe's Tragedy] — [Peter H. Wilson]
+# The Thirty Years War: Europe's Tragedy — Peter H. Wilson
 
 ## Overview & Value for WDS AARs
 * **Main Thesis / Scope:** 
-* **Best Used For:** *(e.g., Orders of Battle, battlefield maps, political context, first-hand soldier accounts)*
+* **Best Used For:** 
 
 ## Chapter & Reading Notes
 * **Chapter / Section 1:** 
 * **Chapter / Section 2:** 
 
 ## Key Quotes & Citations
-> "Quote text here." (p. XX)
 
 ## AARs & Notes Citing This Source
-*(Check Obsidian's Backlinks sidebar to see every note linked here)*
+* [[1619-06-10 Sablat]]
+* [[Bohemian Revolt]]
+* [[Death of Matthias]]
+* [[Electors Meeting]]
+* [[Ferdinand II]]

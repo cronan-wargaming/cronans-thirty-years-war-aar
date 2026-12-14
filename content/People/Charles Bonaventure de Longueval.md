@@ -1,5 +1,5 @@
 ---
-name: Charles Bonaventure de Longeval
+name: Charles Bonaventure de Longueval
 titles: 2nd Count of Bucquoy
 allegiance: Holy Roman Empire, Spain
 active_years: 1571 -1621
@@ -12,7 +12,7 @@ tags:
   - Sablat
 ---
 ![[2nd_Count_Bucquoy_img.png|500]]
-# [Charles Bonaventure de Longeval]
+# Charles Bonaventure de Longueval
 
 ## Overview & Role in the War
 * **Faction / Allegiance:** [[Holy Roman Empire]], [[Kingdom of Spain]]
@@ -20,16 +20,16 @@ tags:
 * **Personality & Reputation:** 
 
 ## Tactical & Strategic Style
-* **Preferred Tactics:** *(e.g., aggressive cavalry charges, entrenched defense, mobile artillery)*
+* **Preferred Tactics:** 
 * **Strengths & Weaknesses:** 
 * **WDS Game Rating / Notes:**
 	* Rating: C
 	* Leadership: C
 
 ## Key Battles & Events
-* Sablat
+* [[1619-06-10 Sablat]]
 * White Mountain
 
 ## Notes & Quotes from Sources
-* **Wilson (p. XX):** 
+* **[[The Thirty Years War Europe's Tragedy|Wilson]]:** 
 * **Other Sources:** 

@@ -8,11 +8,11 @@ tags:
   - Alliance
 ---
 
-# [Anti Imperial]
+# Anti Imperial
 
 ## Organization & Doctrine
-* **Infantry Structure:** *(e.g., Spanish Tercio, Dutch Battalion, Swedish Brigade)*
-* **Cavalry Doctrine:** *(e.g., Caracole pistoliers vs. shock saber charges)*
+* **Infantry Structure:** 
+* **Cavalry Doctrine:** 
 * **Artillery Usage:** 
 
 ## Key Commanders
@@ -26,4 +26,4 @@ tags:
 * **Vulnerabilities to Watch For:** 
 
 ## Major Engagements
-* [[AAR - YYYY-MM-DD Battle Name]]
+* [[1619-06-10 Sablat]]

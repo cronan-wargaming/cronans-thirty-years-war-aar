@@ -1,5 +1,5 @@
 ---
-name: Matthias
+name: Rudolf II
 titles: Holy Roman Emperor
 allegiance: Holy Roman Empire
 active_years: 1552 - 1612
@@ -10,7 +10,7 @@ tags:
   - HolyRomanEmperor
 ---
 ![[Rudolf_II_img.png]]
-# [Rudolf II]
+# Rudolf II
 
 ## Overview & Role in the War
 * **Faction / Allegiance:**  [[Holy Roman Empire]], [[Hapsburgs]]
@@ -18,7 +18,7 @@ tags:
 * **Personality & Reputation:** 
 
 ## Key Battles & Events
-* Brothers Quarrel
+* Brothers' Quarrel
 ## Notes & Quotes from Sources
-* **Wilson (p. XX):** 
+* **[[The Thirty Years War Europe's Tragedy|Wilson]]:** 
 * **Other Sources:** 

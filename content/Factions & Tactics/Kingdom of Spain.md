@@ -1,5 +1,5 @@
 ---
-faction_name:
+faction_name: Kingdom of Spain
 alliance: Catholic / Imperial
 active_period:
 tags:
@@ -8,16 +8,15 @@ tags:
   - Kingdom
 ---
 
-# [Kingdom of Spain]
+# Kingdom of Spain
 
 ## Organization & Doctrine
-* **Infantry Structure:** *(e.g., Spanish Tercio, Dutch Battalion, Swedish Brigade)*
-* **Cavalry Doctrine:** *(e.g., Caracole pistoliers vs. shock saber charges)*
+* **Infantry Structure:** 
+* **Cavalry Doctrine:** 
 * **Artillery Usage:** 
 
 ## Key Commanders
 * [[Charles Bonaventure de Longueval]]
-* [[Person Name]]
 
 ## WDS Game Mechanics & Unit Notes
 * **Typical Unit Quality / Morale:** 
@@ -25,4 +24,3 @@ tags:
 * **Vulnerabilities to Watch For:** 
 
 ## Major Engagements
-* [[AAR - YYYY-MM-DD Battle Name]]

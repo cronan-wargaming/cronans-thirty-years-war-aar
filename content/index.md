@@ -2,7 +2,7 @@
 title: "Cronan's Thirty Years War AAR"
 ---
 
-**Book:** *The Thirty Years War: Europe’s Tragedy* by Peter H. Wilson
+**Book:** [[The Thirty Years War Europe's Tragedy|*The Thirty Years War: Europe’s Tragedy*]] by Peter H. Wilson
 **Game:** Wargame Design Studio (WDS) — *Thirty Years War*
 
 ---
@@ -14,9 +14,9 @@ title: "Cronan's Thirty Years War AAR"
 ---
 
 ## Phase 1: The Bohemian Revolt & Palatinate Campaign (1618–1623)
-**Reading:** Part II, Chapters 9–10 (*The Bohemian Revolt* & *Ferdinand’s Victory*)
+**Reading:** Part II, Chapters 9–10 (*[[Bohemian Revolt|The Bohemian Revolt]]* & *Ferdinand’s Victory*)
 
-- [x] [[1619-06-10 Sablat]] | Historical Victor: Imperial | My Side: Anti Imperail | Result: Draw 
+- [x] [[1619-06-10 Sablat]] | Historical Victor: Imperial | My Side: [[Anti Imperial|Anti-Imperial]] | Result: Draw 
 - [ ] [[AAR - 1620-11-08 White Mountain]] | Historical Victor: Catholic League/Imperial  
 - [ ] [[AAR - 1622-04-27 Mingolsheim]] | Historical Victor: Protestant
 - [ ] [[AAR - 1622-05-06 Wimpfen]] | Historical Victor: Catholic League/Spanish

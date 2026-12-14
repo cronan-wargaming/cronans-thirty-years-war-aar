@@ -11,23 +11,24 @@ tags:
   - WhiteMountain
 ---
 ![[Thurn_img.png]]
-# [# Jindřich Matyáš Thurn]
+# Jindřich Matyáš Thurn
 
 ## Overview & Role in the War
-* **Faction / Allegiance:** [[Anti Imperial]], [[Kingdome of Bohemia]], [[Swedish Empire]]
+* **Faction / Allegiance:** [[Anti Imperial]], [[Kingdom of Bohemia]], [[Swedish Empire]]
 * **Political or Military Role:** Lieutenant General
 * **Personality & Reputation:** 
 
 ## Tactical & Strategic Style
-* **Preferred Tactics:** *(e.g., aggressive cavalry charges, entrenched defense, mobile artillery)*
+* **Preferred Tactics:** 
 * **Strengths & Weaknesses:** 
 * **WDS Game Rating / Notes:**
 	* Rating: C
 	* Leadership: C
 
 ## Key Battles & Events
+* [[Bohemian Revolt]]
 * White Mountain
 
 ## Notes & Quotes from Sources
-* **Wilson (p. XX):** 
+* **[[The Thirty Years War Europe's Tragedy|Wilson]]:** 
 * **Other Sources:** 

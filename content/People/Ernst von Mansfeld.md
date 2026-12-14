@@ -1,6 +1,6 @@
 ---
 name: Ernst von Mansfeld
-titles: 2nd Count of Bucquoy
+titles: 
 allegiance: Anti Imperial
 active_years: 1580 -1626
 fate: Died from Illness
@@ -12,7 +12,7 @@ tags:
   - Sablat
 ---
 ![[Mansfeld_img.png]]
-# [Ernst von Mansfeld]
+# Ernst von Mansfeld
 
 ## Overview & Role in the War
 * **Faction / Allegiance:** [[Anti Imperial]], [[Kingdom of Bohemia]]
@@ -20,15 +20,15 @@ tags:
 * **Personality & Reputation:** 
 
 ## Tactical & Strategic Style
-* **Preferred Tactics:** *(e.g., aggressive cavalry charges, entrenched defense, mobile artillery)*
+* **Preferred Tactics:** 
 * **Strengths & Weaknesses:** 
 * **WDS Game Rating / Notes:** 
 	* Rating: C
 	* Leadership: D
 ## Key Battles & Events
-* Sablat
+* [[1619-06-10 Sablat]]
 * White Mountain
 
 ## Notes & Quotes from Sources
-* **Wilson (p. XX):** 
+* **[[The Thirty Years War Europe's Tragedy|Wilson]]:** 
 * **Other Sources:** 

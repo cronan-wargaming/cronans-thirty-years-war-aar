@@ -10,7 +10,7 @@ tags:
   - HolyRomanEmperor
 ---
 ![[Matthais_img.png]]
-# [Matthias]
+# Matthias
 
 ## Overview & Role in the War
 * **Faction / Allegiance:**  [[Holy Roman Empire]], [[Hapsburgs]]
@@ -18,10 +18,10 @@ tags:
 * **Personality & Reputation:** 
 
 ## Key Battles & Events
-* Brothers Qurall
+* Brothers' Quarrel
 * [[Death of Matthias]]
 * [[Bohemian Revolt]]
 
 ## Notes & Quotes from Sources
-* **Wilson (p. XX):** 
+* **[[The Thirty Years War Europe's Tragedy|Wilson]]:** 
 * **Other Sources:** 
