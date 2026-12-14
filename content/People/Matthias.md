@@ -1,7 +1,9 @@
 ---
+title: "Matthias"
 name: Matthias
 titles: Holy Roman Emperor
-allegiance: Holy Roman Empire
+allegiance:
+  - "[[Holy Roman Empire]]"
 active_years: 1557 - 1619
 fate: Died as Holy Roman Emperor
 tags:
@@ -9,8 +11,7 @@ tags:
   - Person
   - HolyRomanEmperor
 ---
-![[Matthais_img.png]]
-# Matthias
+![[Matthais_img.png|250]]
 
 ## Overview & Role in the War
 * **Faction / Allegiance:**  [[Holy Roman Empire]], [[Hapsburgs]]

@@ -1,16 +1,17 @@
 ---
+title: "Death of Matthias (1619-03-20)"
 event_name: Death of Matthias
 date: 1619-03-20
 war_phase: Bohemian Revolt
 key_factions:
-  - Holy Roman Empire, Kingdom of Bohemia, Anti Imperials
+  - "[[Holy Roman Empire]]"
+  - "[[Kingdom of Bohemia]]"
+  - "[[Anti Imperial]]"
 tags:
   - ThirtyYearsWar
   - Event
   - BohemianRevolt
 ---
-
-# Death of Matthias (1619-03-20)
 
 ## Summary & Historical Context
 * **What Happened:** [[Matthias]], the Holy Roman Emperor, died without an heir, and his lands passed to his cousin [[Ferdinand II]]. This further angered the Protestants who were already involved in the [[Bohemian Revolt]]. The revolt would only deepen when [[Ferdinand II]] became the next Holy Roman Emperor.

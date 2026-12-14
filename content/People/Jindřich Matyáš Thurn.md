@@ -1,7 +1,11 @@
 ---
+title: "Jindřich Matyáš Thurn"
 name: Jindřich Matyáš Thurn
 titles: Bohemian Nobleman
-allegiance: Holy Roman Empire, Kingdom of Bohemia, Swedish Empire
+allegiance:
+  - "[[Holy Roman Empire]]"
+  - "[[Kingdom of Bohemia]]"
+  - "[[Swedish Empire]]"
 active_years: 1567 - 1640
 fate: Died from natural causes
 tags:
@@ -10,8 +14,7 @@ tags:
   - General
   - WhiteMountain
 ---
-![[Thurn_img.png]]
-# Jindřich Matyáš Thurn
+![[Thurn_img.png|250]]
 
 ## Overview & Role in the War
 * **Faction / Allegiance:** [[Anti Imperial]], [[Kingdom of Bohemia]], [[Swedish Empire]]

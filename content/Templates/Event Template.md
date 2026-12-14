@@ -1,12 +1,12 @@
 ---
+title: "[Event / Treaty / Campaign Name] ([Date])"
 event_name: 
 date: 
 war_phase: 
-key_factions: []
+key_factions:
+  - "[[Faction Name]]"
 tags: [ThirtyYearsWar, Event]
 ---
-
-# [Event / Treaty / Campaign Name] ([Date])
 
 ## Summary & Historical Context
 * **What Happened:** 

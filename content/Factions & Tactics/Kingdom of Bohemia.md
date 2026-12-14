@@ -1,4 +1,5 @@
 ---
+title: "Kingdom of Bohemia"
 faction_name: Kingdom of Bohemia
 alliance: Protestant / Anti Imperial
 active_period:
@@ -7,8 +8,6 @@ tags:
   - Faction
   - Kingdom
 ---
-
-# Kingdom of Bohemia
 
 ## Organization & Doctrine
 * **Infantry Structure:** 

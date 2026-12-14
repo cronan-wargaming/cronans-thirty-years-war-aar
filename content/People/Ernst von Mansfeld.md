@@ -1,8 +1,10 @@
 ---
+title: "Ernst von Mansfeld"
 name: Ernst von Mansfeld
 titles: 
-allegiance: Anti Imperial
-active_years: 1580 -1626
+allegiance:
+  - "[[Anti Imperial]]"
+active_years: 1580 - 1626
 fate: Died from Illness
 tags:
   - ThirtyYearsWar
@@ -11,8 +13,7 @@ tags:
   - WhiteMountain
   - Sablat
 ---
-![[Mansfeld_img.png]]
-# Ernst von Mansfeld
+![[Mansfeld_img.png|250]]
 
 ## Overview & Role in the War
 * **Faction / Allegiance:** [[Anti Imperial]], [[Kingdom of Bohemia]]

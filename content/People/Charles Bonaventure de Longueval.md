@@ -1,8 +1,11 @@
 ---
+title: "Charles Bonaventure de Longueval"
 name: Charles Bonaventure de Longueval
 titles: 2nd Count of Bucquoy
-allegiance: Holy Roman Empire, Spain
-active_years: 1571 -1621
+allegiance:
+  - "[[Holy Roman Empire]]"
+  - "[[Kingdom of Spain]]"
+active_years: 1571 - 1621
 fate: Killed during the siege of Neuhäusel Fortress
 tags:
   - ThirtyYearsWar
@@ -11,8 +14,7 @@ tags:
   - WhiteMountain
   - Sablat
 ---
-![[2nd_Count_Bucquoy_img.png|500]]
-# Charles Bonaventure de Longueval
+![[2nd_Count_Bucquoy_img.png|250]]
 
 ## Overview & Role in the War
 * **Faction / Allegiance:** [[Holy Roman Empire]], [[Kingdom of Spain]]

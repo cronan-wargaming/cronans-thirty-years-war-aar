@@ -1,7 +1,9 @@
 ---
+title: "Rudolf II"
 name: Rudolf II
 titles: Holy Roman Emperor
-allegiance: Holy Roman Empire
+allegiance:
+  - "[[Holy Roman Empire]]"
 active_years: 1552 - 1612
 fate: Died as Holy Roman Emperor
 tags:
@@ -9,8 +11,7 @@ tags:
   - Person
   - HolyRomanEmperor
 ---
-![[Rudolf_II_img.png]]
-# Rudolf II
+![[Rudolf_II_img.png|250]]
 
 ## Overview & Role in the War
 * **Faction / Allegiance:**  [[Holy Roman Empire]], [[Hapsburgs]]

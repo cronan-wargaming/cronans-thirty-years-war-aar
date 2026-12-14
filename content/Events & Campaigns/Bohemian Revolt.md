@@ -1,16 +1,18 @@
 ---
+title: "Bohemian Revolt (1618–1620)"
 event_name: Bohemian Revolt
 date: 1618 - 1620
 war_phase: Bohemian Revolt
 key_factions:
-  - Holy Roman Empire, Habsburg, Kingdom of Bohemia, Anti Imperials
+  - "[[Holy Roman Empire]]"
+  - "[[Hapsburgs]]"
+  - "[[Kingdom of Bohemia]]"
+  - "[[Anti Imperial]]"
 tags:
   - ThirtyYearsWar
   - Event
   - BohemianRevolt
 ---
-
-# Bohemian Revolt (1618–1620)
 
 ## Summary & Historical Context
 * **What Happened:** The beginning phase of the Thirty Years' War, which saw the Protestants of Bohemia revolt against the rule and decrees of [[Matthias]] and [[Ferdinand II]] after him.

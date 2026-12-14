@@ -1,4 +1,5 @@
 ---
+title: "Hapsburgs"
 faction_name: Hapsburgs
 alliance: Catholic / Imperial
 active_period:
@@ -7,8 +8,6 @@ tags:
   - Faction
   - Family
 ---
-
-# Hapsburgs
 
 ## Organization & Doctrine
 * **Infantry Structure:** 

@@ -1,4 +1,5 @@
 ---
+title: "Swedish Empire"
 faction_name: Swedish Empire
 alliance: Protestant / Anti Imperial
 active_period:
@@ -7,8 +8,6 @@ tags:
   - Faction
   - Empire
 ---
-
-# Swedish Empire
 
 ## Organization & Doctrine
 * **Infantry Structure:** 

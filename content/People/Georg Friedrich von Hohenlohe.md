@@ -1,7 +1,9 @@
 ---
+title: "Georg Friedrich von Hohenlohe"
 name: Georg Friedrich von Hohenlohe
 titles: Count of Hohenlohe
-allegiance: Anti Imperial
+allegiance:
+  - "[[Anti Imperial]]"
 active_years: 1569 - 1645
 fate: Died from natural causes
 tags:
@@ -9,9 +11,9 @@ tags:
   - Person
   - General
   - WhiteMountain
+  - Sablat
 ---
-![[Hohenlohe_img.png]]
-# Georg Friedrich von Hohenlohe
+![[Hohenlohe_img.png|250]]
 
 ## Overview & Role in the War
 * **Faction / Allegiance:** [[Anti Imperial]], [[Kingdom of Bohemia]]

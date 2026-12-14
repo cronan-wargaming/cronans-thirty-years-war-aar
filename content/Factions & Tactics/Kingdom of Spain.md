@@ -1,4 +1,5 @@
 ---
+title: "Kingdom of Spain"
 faction_name: Kingdom of Spain
 alliance: Catholic / Imperial
 active_period:
@@ -7,8 +8,6 @@ tags:
   - Faction
   - Kingdom
 ---
-
-# Kingdom of Spain
 
 ## Organization & Doctrine
 * **Infantry Structure:** 

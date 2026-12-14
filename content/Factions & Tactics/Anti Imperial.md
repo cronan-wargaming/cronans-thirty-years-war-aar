@@ -1,4 +1,5 @@
 ---
+title: "Anti Imperial"
 faction_name: Anti Imperial
 alliance: Protestant / Kingdom of Bohemia
 active_period:
@@ -7,8 +8,6 @@ tags:
   - Faction
   - Alliance
 ---
-
-# Anti Imperial
 
 ## Organization & Doctrine
 * **Infantry Structure:** 

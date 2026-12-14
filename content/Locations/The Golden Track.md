@@ -1,4 +1,5 @@
 ---
+title: "The Golden Track (Bohemia)"
 location_name: The Golden Track
 region_or_state: Bohemia
 location_type: Trade Route
@@ -7,8 +8,6 @@ tags:
   - ThirtyYearsWar
   - Location
 ---
-
-# The Golden Track (Bohemia)
 
 ## 1. Strategic & Geographic Overview
 * **Geographic Setting:** The route ran over the Bohemian Forest (Šumava) from the Catholic bishopric of Passau in Bavaria into southern Bohemia.

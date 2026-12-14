@@ -1,11 +1,10 @@
 ---
+title: "[Army or Faction Name]"
 faction_name: 
 alliance: Catholic / Imperial / Protestant / Franco-Swedish
 active_period: 
 tags: [ThirtyYearsWar, Faction]
 ---
-
-# [Army or Faction Name]
 
 ## Organization & Doctrine
 * **Infantry Structure:** *(e.g., Spanish Tercio, Dutch Battalion, Swedish Brigade)*

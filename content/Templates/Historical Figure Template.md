@@ -1,13 +1,14 @@
 ---
+title: "[Full Name & Title]"
 name: 
 titles: 
-allegiance: 
+allegiance:
+  - "[[Faction Name]]"
 active_years: 
 fate: 
 tags: [ThirtyYearsWar, Person]
 ---
-
-# [Full Name & Title]
+![[Insert_Portrait.png|250]]
 
 ## Overview & Role in the War
 * **Faction / Allegiance:** 

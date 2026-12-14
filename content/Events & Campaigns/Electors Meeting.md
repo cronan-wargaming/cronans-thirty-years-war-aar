@@ -1,16 +1,16 @@
 ---
+title: "Electors Meeting (1619-08-28)"
 event_name: Electors Meeting
 date: 1619-08-28
 war_phase: Bohemian Revolt
 key_factions:
-  - Holy Roman Empire, Kingdom of Bohemia
+  - "[[Holy Roman Empire]]"
+  - "[[Kingdom of Bohemia]]"
 tags:
   - ThirtyYearsWar
   - Event
   - BohemianRevolt
 ---
-
-# Electors Meeting (1619-08-28)
 
 ## Summary & Historical Context
 * **What Happened:** [[Ferdinand II]] was unanimously elected Holy Roman Emperor.

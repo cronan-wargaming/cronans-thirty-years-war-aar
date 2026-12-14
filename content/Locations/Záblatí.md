@@ -1,4 +1,5 @@
 ---
+title: "Záblatí (Bohemia)"
 location_name: Záblatí
 region_or_state: Bohemia
 location_type: Town
@@ -7,8 +8,6 @@ tags:
   - ThirtyYearsWar
   - Location
 ---
-
-# Záblatí (Bohemia)
 
 ## 1. Strategic & Geographic Overview
 * **Geographic Setting:** 

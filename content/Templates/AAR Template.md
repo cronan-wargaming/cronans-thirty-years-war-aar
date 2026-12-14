@@ -1,4 +1,5 @@
 ---
+title: "AAR: [Battle Name] ([Date])"
 battle: 
 historical_date: 
 war_phase: 
@@ -10,8 +11,6 @@ wilson_pages:
 other_sources: []
 tags: [WDS, ThirtyYearsWar, AAR]
 ---
-
-# AAR: [Battle Name] ([Date])
 
 ## 1. Historical Context
 * **Strategic Situation:** 
@@ -46,13 +45,13 @@ tags: [WDS, ThirtyYearsWar, AAR]
 ## 4. Battle Narrative
 
 ### Phase I: Opening Moves (Turns 1–X)
-* 
+* **Turn 1:** 
 
 ### Phase II: The Main Clash (Turns X–Y)
-* 
+* **Turn X:** 
 
 ### Phase III: Crisis & Resolution (Turns Y–End)
-* 
+* **Turn Y:** 
 
 ![[Insert_Turning_Point_Screenshot.png]]
 *Caption: The decisive moment of the battle.*
@@ -71,8 +70,3 @@ tags: [WDS, ThirtyYearsWar, AAR]
 
 * **How It Compared to History:** 
 * **Tactical Takeaways (Pike, Shot & Cavalry):** 
-
-
-Make a note of something, [[create a link]], or try [the Importer](obsidian://show-plugin?id=obsidian-importer)!
-
-When you're ready, delete this note and make the vault your own.

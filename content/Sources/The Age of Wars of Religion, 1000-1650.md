@@ -1,5 +1,5 @@
 ---
-title: The Age of Wars of Religion, 1000-1650
+title: "The Age of Wars of Religion, 1000-1650 — Cathal J. Nolan"
 author: Cathal J. Nolan
 publication_year: "2006"
 source_type: Book
@@ -8,8 +8,7 @@ tags:
   - ThirtyYearsWar
   - Source
 ---
-![[Nolan_book_img.png]]
-# The Age of Wars of Religion, 1000-1650 — Cathal J. Nolan
+![[Nolan_book_img.png|300]]
 
 ## Overview & Value for WDS AARs
 * **Main Thesis / Scope:** 

@@ -1,12 +1,11 @@
 ---
+title: "[Location Name] ([Region / Territory])"
 location_name: 
 region_or_state: 
 location_type: Battlefield / Fortress / City / River Crossing / Region
 strategic_importance: High / Medium / Low
 tags: [ThirtyYearsWar, Location]
 ---
-
-# [Location Name] ([Region / Territory])
 
 ## 1. Strategic & Geographic Overview
 * **Geographic Setting:** *(e.g., Elbe River crossing, Palatinate crossroads, Bohemian plain)*

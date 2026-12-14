@@ -1,4 +1,5 @@
 ---
+title: "Holy Roman Empire"
 faction_name: Holy Roman Empire
 alliance: Catholic / Imperial
 active_period:
@@ -7,8 +8,6 @@ tags:
   - Faction
   - Empire
 ---
-
-# Holy Roman Empire
 
 ## Key Commanders
 * [[Charles Bonaventure de Longueval]]

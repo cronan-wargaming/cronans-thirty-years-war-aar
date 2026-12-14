@@ -1,5 +1,5 @@
 ---
-title: The Thirty Years War Europe's Tragedy
+title: "The Thirty Years War: Europe's Tragedy — Peter H. Wilson"
 author: Peter H. Wilson
 publication_year: "2009"
 source_type: Book
@@ -8,8 +8,7 @@ tags:
   - ThirtyYearsWar
   - Source
 ---
-![[Wilson_book_img.png]]
-# The Thirty Years War: Europe's Tragedy — Peter H. Wilson
+![[Wilson_book_img.png|300]]
 
 ## Overview & Value for WDS AARs
 * **Main Thesis / Scope:** 

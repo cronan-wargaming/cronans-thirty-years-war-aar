@@ -1,13 +1,12 @@
 ---
-title: 
+title: "[Book or Source Title] — [Author]"
 author: 
 publication_year: 
 source_type: Book / Article / Video / Podcast
 focus: Strategic / Tactical / Biographical / Uniforms & OOB
 tags: [ThirtyYearsWar, Source]
 ---
-
-# [Book or Source Title] — [Author]
+![[Insert_Book_Cover.png|300]]
 
 ## Overview & Value for WDS AARs
 * **Main Thesis / Scope:** 

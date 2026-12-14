@@ -1,7 +1,9 @@
 ---
+title: "Ferdinand II"
 name: Ferdinand II
 titles: Holy Roman Emperor, King of Bohemia, King of Hungary, King of Croatia
-allegiance: Holy Roman Empire
+allegiance:
+  - "[[Holy Roman Empire]]"
 active_years: 1578 - 1637
 fate: Died as Holy Roman Emperor
 tags:
@@ -9,8 +11,7 @@ tags:
   - Person
   - HolyRomanEmperor
 ---
-![[Ferdinand_II_img.png]]
-# Ferdinand II
+![[Ferdinand_II_img.png|250]]
 
 ## Overview & Role in the War
 * **Faction / Allegiance:** [[Holy Roman Empire]], [[Hapsburgs]]
